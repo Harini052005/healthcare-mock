@@ -1,0 +1,14 @@
+{
+  "name": "safewatch-ai-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SafeWatch AI Hospital Patient Safety Monitoring System - Root Workspace",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend dev\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
